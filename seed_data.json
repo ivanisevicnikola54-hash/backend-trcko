@@ -1,0 +1,2613 @@
+{
+  "restaurants": [
+    {
+      "id": 60,
+      "name": "Kvart 25",
+      "cat": "restaurant",
+      "rating": 4.8,
+      "reviews": 312,
+      "time": "25-40",
+      "delivery": 0,
+      "minOrder": 900,
+      "icon": "🍲",
+      "img": "https://images.unsplash.com/photo-1547592180-85f173990554?w=400&h=300&fit=crop",
+      "promo": "−15%",
+      "tags": [
+        "Domaća",
+        "Supe",
+        "Roštilj"
+      ],
+      "addr": "Kvart 25, Ćuprija",
+      "isOpen": true,
+      "distance": "0.9km",
+      "city": "cuprija"
+    },
+    {
+      "id": 61,
+      "name": "Leb & Soul",
+      "cat": "restaurant",
+      "rating": 4.9,
+      "reviews": 487,
+      "time": "25-40",
+      "delivery": 0,
+      "minOrder": 1000,
+      "icon": "🥩",
+      "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop",
+      "promo": "1+1",
+      "tags": [
+        "Roštilj",
+        "Ćevapi",
+        "Domaća"
+      ],
+      "addr": "Karađorđeva bb, Ćuprija",
+      "isOpen": true,
+      "distance": "1.1km",
+      "city": "cuprija"
+    },
+    {
+      "id": 62,
+      "name": "Plava Laguna",
+      "cat": "restaurant",
+      "rating": 4.7,
+      "reviews": 256,
+      "time": "30-45",
+      "delivery": 0,
+      "minOrder": 1000,
+      "icon": "🍽️",
+      "img": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Domaća",
+        "Roštilj",
+        "Riba"
+      ],
+      "addr": "Cara Lazara 12, Ćuprija",
+      "isOpen": true,
+      "distance": "1.4km",
+      "city": "cuprija"
+    },
+    {
+      "id": 63,
+      "name": "Waffle Store",
+      "cat": "cafe",
+      "rating": 4.8,
+      "reviews": 398,
+      "time": "15-25",
+      "delivery": 0,
+      "minOrder": 500,
+      "icon": "🧇",
+      "img": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=400&h=300&fit=crop",
+      "promo": "Novo",
+      "tags": [
+        "Vafli",
+        "Palačinke",
+        "Slatko"
+      ],
+      "addr": "Kneza Miloša 8, Ćuprija",
+      "isOpen": true,
+      "distance": "0.6km",
+      "city": "cuprija"
+    },
+    {
+      "id": 64,
+      "name": "Marchello Picerija",
+      "cat": "restaurant",
+      "rating": 4.6,
+      "reviews": 421,
+      "time": "20-35",
+      "delivery": 0,
+      "minOrder": 800,
+      "icon": "🍕",
+      "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop",
+      "promo": "−20%",
+      "tags": [
+        "Pizza",
+        "Pasta",
+        "Italijanska"
+      ],
+      "addr": "Đorđa Jovanovića 5, Ćuprija",
+      "isOpen": true,
+      "distance": "0.8km",
+      "city": "cuprija"
+    },
+    {
+      "id": 65,
+      "name": "Zar Restoran",
+      "cat": "restaurant",
+      "rating": 4.7,
+      "reviews": 203,
+      "time": "30-45",
+      "delivery": 0,
+      "minOrder": 1200,
+      "icon": "🍽️",
+      "img": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Domaća",
+        "Catering",
+        "Plate"
+      ],
+      "addr": "7. juli bb, Ćuprija",
+      "isOpen": true,
+      "distance": "1.6km",
+      "city": "cuprija"
+    },
+    {
+      "id": 66,
+      "name": "Gurman Ćaka",
+      "cat": "fastFood",
+      "rating": 4.5,
+      "reviews": 534,
+      "time": "15-25",
+      "delivery": 0,
+      "minOrder": 700,
+      "icon": "🍔",
+      "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Burger",
+        "Roštilj",
+        "Pljeskavica"
+      ],
+      "addr": "Miodraga Novakovića 14, Ćuprija",
+      "isOpen": true,
+      "distance": "0.7km",
+      "city": "cuprija"
+    },
+    {
+      "id": 67,
+      "name": "Pekara Despacito",
+      "cat": "bakery",
+      "rating": 4.6,
+      "reviews": 612,
+      "time": "5-15",
+      "delivery": 0,
+      "minOrder": 250,
+      "icon": "🥐",
+      "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Burek",
+        "Pecivo",
+        "Krofne"
+      ],
+      "addr": "Bulevar vojske 140, Ćuprija",
+      "isOpen": true,
+      "distance": "0.5km",
+      "city": "cuprija"
+    },
+    {
+      "id": 1,
+      "name": "Caravaggio Pizzeria",
+      "cat": "restaurant",
+      "rating": 4.8,
+      "reviews": 342,
+      "time": "25-35",
+      "delivery": 0,
+      "minOrder": 1200,
+      "icon": "🍕",
+      "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop",
+      "promo": "−20%",
+      "tags": [
+        "Pizza",
+        "Pasta",
+        "Italijanska"
+      ],
+      "addr": "Kralja Petra I 182",
+      "isOpen": true,
+      "distance": "1.2km",
+      "city": "mladenovac"
+    },
+    {
+      "id": 2,
+      "name": "Fast Food Industrija",
+      "cat": "fastFood",
+      "rating": 4.5,
+      "reviews": 567,
+      "time": "15-25",
+      "delivery": 0,
+      "minOrder": 800,
+      "icon": "🍔",
+      "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Burger",
+        "Pomfrit",
+        "Roštilj"
+      ],
+      "addr": "Janka Katića 17",
+      "isOpen": true,
+      "distance": "0.8km",
+      "city": "mladenovac"
+    },
+    {
+      "id": 3,
+      "name": "Roštiljnica Bujagić",
+      "cat": "restaurant",
+      "rating": 4.9,
+      "reviews": 891,
+      "time": "30-45",
+      "delivery": 150,
+      "minOrder": 1500,
+      "icon": "🥩",
+      "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop",
+      "promo": "1+1",
+      "tags": [
+        "Roštilj",
+        "Ćevapi",
+        "Domaća"
+      ],
+      "addr": "Milana Pavlovića 67",
+      "isOpen": true,
+      "distance": "2.1km",
+      "city": "mladenovac"
+    },
+    {
+      "id": 4,
+      "name": "Kafeterija Crema",
+      "cat": "cafe",
+      "rating": 4.7,
+      "reviews": 234,
+      "time": "10-20",
+      "delivery": 0,
+      "minOrder": 400,
+      "icon": "☕",
+      "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Kafa",
+        "Kolači",
+        "Torte"
+      ],
+      "addr": "Nikole Pašića 31",
+      "isOpen": true,
+      "distance": "0.5km",
+      "city": "mladenovac"
+    },
+    {
+      "id": 5,
+      "name": "Pekara Zlatni Klas",
+      "cat": "bakery",
+      "rating": 4.4,
+      "reviews": 456,
+      "time": "10-15",
+      "delivery": 0,
+      "minOrder": 300,
+      "icon": "🥐",
+      "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Pecivo",
+        "Burek",
+        "Krofne"
+      ],
+      "addr": "Vuka Karadžića 36",
+      "isOpen": true,
+      "distance": "0.3km",
+      "city": "mladenovac"
+    },
+    {
+      "id": 6,
+      "name": "Peking Garden",
+      "cat": "restaurant",
+      "rating": 4.3,
+      "reviews": 178,
+      "time": "35-50",
+      "delivery": 120,
+      "minOrder": 1000,
+      "icon": "🥡",
+      "img": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400&h=300&fit=crop",
+      "promo": "Novo",
+      "tags": [
+        "Kineska",
+        "Azijska",
+        "Wok"
+      ],
+      "addr": "Vojvode Putnika 11",
+      "isOpen": true,
+      "distance": "1.8km",
+      "city": "mladenovac"
+    },
+    {
+      "id": 7,
+      "name": "Fit Bar Mladenovac",
+      "cat": "healthy",
+      "rating": 4.6,
+      "reviews": 189,
+      "time": "15-25",
+      "delivery": 0,
+      "minOrder": 600,
+      "icon": "🥗",
+      "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop",
+      "promo": "−15%",
+      "tags": [
+        "Salate",
+        "Smoothie",
+        "Zdravo"
+      ],
+      "addr": "Trg Republike 5",
+      "isOpen": true,
+      "distance": "0.9km",
+      "city": "mladenovac"
+    },
+    {
+      "id": 10,
+      "name": "Restoran Apis",
+      "cat": "restaurant",
+      "rating": 4.8,
+      "reviews": 412,
+      "time": "25-40",
+      "delivery": 0,
+      "minOrder": 1000,
+      "icon": "🍽️",
+      "img": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Domaća",
+        "Roštilj",
+        "Etno"
+      ],
+      "addr": "Vožda Karađorđa bb",
+      "isOpen": true,
+      "distance": "1.0km",
+      "city": "paracin"
+    },
+    {
+      "id": 11,
+      "name": "Restoran Vojvoda",
+      "cat": "restaurant",
+      "rating": 4.6,
+      "reviews": 189,
+      "time": "30-45",
+      "delivery": 100,
+      "minOrder": 1200,
+      "icon": "🥩",
+      "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=400&h=300&fit=crop",
+      "promo": "−15%",
+      "tags": [
+        "Domaća",
+        "Roštilj",
+        "Uživo muzika"
+      ],
+      "addr": "Tome Živanovića 5",
+      "isOpen": true,
+      "distance": "1.5km",
+      "city": "paracin"
+    },
+    {
+      "id": 12,
+      "name": "Burger House 035",
+      "cat": "fastFood",
+      "rating": 4.4,
+      "reviews": 334,
+      "time": "15-25",
+      "delivery": 0,
+      "minOrder": 700,
+      "icon": "🍔",
+      "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Burger",
+        "Pomfrit",
+        "Wrap"
+      ],
+      "addr": "Nemanjina 22",
+      "isOpen": true,
+      "distance": "0.7km",
+      "city": "paracin"
+    },
+    {
+      "id": 13,
+      "name": "Picerija Milano",
+      "cat": "restaurant",
+      "rating": 4.5,
+      "reviews": 267,
+      "time": "20-35",
+      "delivery": 0,
+      "minOrder": 800,
+      "icon": "🍕",
+      "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Pizza",
+        "Pasta",
+        "Calzone"
+      ],
+      "addr": "Branka Krsmanovića 8",
+      "isOpen": true,
+      "distance": "1.2km",
+      "city": "paracin"
+    },
+    {
+      "id": 14,
+      "name": "Pekara Centar",
+      "cat": "bakery",
+      "rating": 4.3,
+      "reviews": 521,
+      "time": "5-15",
+      "delivery": 0,
+      "minOrder": 200,
+      "icon": "🥐",
+      "img": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Burek",
+        "Pecivo",
+        "Sendvič"
+      ],
+      "addr": "Žike Popovića 12",
+      "isOpen": true,
+      "distance": "0.4km",
+      "city": "paracin"
+    },
+    {
+      "id": 20,
+      "name": "Restoran La Porta",
+      "cat": "restaurant",
+      "rating": 4.7,
+      "reviews": 198,
+      "time": "25-40",
+      "delivery": 0,
+      "minOrder": 1000,
+      "icon": "🍕",
+      "img": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Italijanska",
+        "Pizza",
+        "Pasta"
+      ],
+      "addr": "Trg Heroja 20",
+      "isOpen": true,
+      "distance": "1.1km",
+      "city": "palanka"
+    },
+    {
+      "id": 21,
+      "name": "Ribareva Priča",
+      "cat": "restaurant",
+      "rating": 4.8,
+      "reviews": 156,
+      "time": "30-50",
+      "delivery": 150,
+      "minOrder": 1500,
+      "icon": "🐟",
+      "img": "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=400&h=300&fit=crop",
+      "promo": "−20%",
+      "tags": [
+        "Riba",
+        "Riblja čorba",
+        "Domaća"
+      ],
+      "addr": "Dr Rajsa bb",
+      "isOpen": true,
+      "distance": "2.0km",
+      "city": "palanka"
+    },
+    {
+      "id": 22,
+      "name": "Canteen Restoran",
+      "cat": "restaurant",
+      "rating": 4.9,
+      "reviews": 89,
+      "time": "20-35",
+      "delivery": 0,
+      "minOrder": 900,
+      "icon": "🍽️",
+      "img": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop",
+      "promo": "Novo",
+      "tags": [
+        "Moderna",
+        "Burger",
+        "Salata"
+      ],
+      "addr": "Palačka 44",
+      "isOpen": true,
+      "distance": "0.8km",
+      "city": "palanka"
+    },
+    {
+      "id": 23,
+      "name": "Fast Food Palanka",
+      "cat": "fastFood",
+      "rating": 4.2,
+      "reviews": 412,
+      "time": "10-20",
+      "delivery": 0,
+      "minOrder": 500,
+      "icon": "🍔",
+      "img": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Burger",
+        "Ćevapi",
+        "Pljeskavica"
+      ],
+      "addr": "Vuka Karadžića 15",
+      "isOpen": true,
+      "distance": "0.6km",
+      "city": "palanka"
+    },
+    {
+      "id": 30,
+      "name": "Restoran Splav",
+      "cat": "restaurant",
+      "rating": 4.6,
+      "reviews": 445,
+      "time": "25-40",
+      "delivery": 0,
+      "minOrder": 1200,
+      "icon": "🚢",
+      "img": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Domaća",
+        "Riba",
+        "Roštilj"
+      ],
+      "addr": "Pored Velike Morave",
+      "isOpen": true,
+      "distance": "1.5km",
+      "city": "plana"
+    },
+    {
+      "id": 31,
+      "name": "Picerija Napoli",
+      "cat": "restaurant",
+      "rating": 4.4,
+      "reviews": 223,
+      "time": "20-30",
+      "delivery": 0,
+      "minOrder": 800,
+      "icon": "🍕",
+      "img": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=400&h=300&fit=crop",
+      "promo": "1+1",
+      "tags": [
+        "Pizza",
+        "Pasta",
+        "Calzone"
+      ],
+      "addr": "Miloša Velikog 18",
+      "isOpen": true,
+      "distance": "0.9km",
+      "city": "plana"
+    },
+    {
+      "id": 32,
+      "name": "Motel Krnjevo",
+      "cat": "restaurant",
+      "rating": 4.3,
+      "reviews": 167,
+      "time": "30-45",
+      "delivery": 200,
+      "minOrder": 1000,
+      "icon": "🥩",
+      "img": "https://images.unsplash.com/photo-1555992336-03a23c7b20ee?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Domaća",
+        "Roštilj",
+        "Kafana"
+      ],
+      "addr": "Nikole Pašića 76a, Krnjevo",
+      "isOpen": true,
+      "distance": "3.2km",
+      "city": "plana"
+    },
+    {
+      "id": 40,
+      "name": "Restoran Kosmaj",
+      "cat": "restaurant",
+      "rating": 4.7,
+      "reviews": 312,
+      "time": "25-40",
+      "delivery": 0,
+      "minOrder": 1000,
+      "icon": "⛰️",
+      "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Domaća",
+        "Roštilj",
+        "Etno"
+      ],
+      "addr": "Kosmajski put bb",
+      "isOpen": true,
+      "distance": "2.1km",
+      "city": "sopot"
+    },
+    {
+      "id": 41,
+      "name": "Pizza Plus Sopot",
+      "cat": "fastFood",
+      "rating": 4.3,
+      "reviews": 189,
+      "time": "15-25",
+      "delivery": 0,
+      "minOrder": 600,
+      "icon": "🍕",
+      "img": "https://images.unsplash.com/photo-1588315029754-2dd089d39a1a?w=400&h=300&fit=crop",
+      "promo": "−10%",
+      "tags": [
+        "Pizza",
+        "Sendvič",
+        "Palacinke"
+      ],
+      "addr": "Kneza Miloša 12",
+      "isOpen": true,
+      "distance": "0.7km",
+      "city": "sopot"
+    },
+    {
+      "id": 42,
+      "name": "Kafe Anđela",
+      "cat": "cafe",
+      "rating": 4.5,
+      "reviews": 145,
+      "time": "10-20",
+      "delivery": 80,
+      "minOrder": 300,
+      "icon": "☕",
+      "img": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Kafa",
+        "Kolači",
+        "Sok"
+      ],
+      "addr": "Sopot centar",
+      "isOpen": true,
+      "distance": "0.5km",
+      "city": "sopot"
+    },
+    {
+      "id": 50,
+      "name": "Restoran Vojvodina",
+      "cat": "restaurant",
+      "rating": 4.6,
+      "reviews": 234,
+      "time": "25-40",
+      "delivery": 0,
+      "minOrder": 1000,
+      "icon": "🍽️",
+      "img": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Domaća",
+        "Roštilj",
+        "Vojvođanska"
+      ],
+      "addr": "Knez Mihajlova 5",
+      "isOpen": true,
+      "distance": "1.0km",
+      "city": "odzaci"
+    },
+    {
+      "id": 51,
+      "name": "Pizza Napolitano",
+      "cat": "fastFood",
+      "rating": 4.4,
+      "reviews": 312,
+      "time": "15-25",
+      "delivery": 0,
+      "minOrder": 700,
+      "icon": "🍕",
+      "img": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Pizza",
+        "Pasta",
+        "Calzone"
+      ],
+      "addr": "Maršala Tita 22",
+      "isOpen": true,
+      "distance": "0.8km",
+      "city": "odzaci"
+    },
+    {
+      "id": 52,
+      "name": "Pekara Sunce",
+      "cat": "bakery",
+      "rating": 4.5,
+      "reviews": 423,
+      "time": "5-15",
+      "delivery": 0,
+      "minOrder": 200,
+      "icon": "🥐",
+      "img": "https://images.unsplash.com/photo-1517433367423-f7e136cd2b45?w=400&h=300&fit=crop",
+      "promo": null,
+      "tags": [
+        "Burek",
+        "Pecivo",
+        "Pita"
+      ],
+      "addr": "JNA 8",
+      "isOpen": true,
+      "distance": "0.4km",
+      "city": "odzaci"
+    }
+  ],
+  "menus": {
+    "1": [
+      {
+        "id": 101,
+        "name": "Margherita",
+        "desc": "Paradajz sos, mocarela, svež bosiljak",
+        "price": 890,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 102,
+        "name": "Capricciosa",
+        "desc": "Šunka, pečurke, masline, kačkavalj",
+        "price": 1050,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 750,
+        "category": "Pizza"
+      },
+      {
+        "id": 103,
+        "name": "Quattro Formaggi",
+        "desc": "4 vrste sira, med, orah",
+        "price": 1190,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 820,
+        "category": "Pizza"
+      },
+      {
+        "id": 104,
+        "name": "Pasta Carbonara",
+        "desc": "Špagete, panceta, parmezan, jaje",
+        "price": 950,
+        "icon": "🍝",
+        "img": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 610,
+        "category": "Pasta"
+      },
+      {
+        "id": 105,
+        "name": "Pasta Bolognese",
+        "desc": "Špagete, mleveno meso, paradajz",
+        "price": 880,
+        "icon": "🍝",
+        "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 590,
+        "category": "Pasta"
+      },
+      {
+        "id": 106,
+        "name": "Tiramisu",
+        "desc": "Klasičan italijanski desert",
+        "price": 450,
+        "icon": "🍰",
+        "img": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 380,
+        "category": "Desert"
+      },
+      {
+        "id": 107,
+        "name": "Bruschetta",
+        "desc": "Paradajz, bosiljak, beli luk, maslinovo ulje",
+        "price": 390,
+        "icon": "🥖",
+        "img": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 220,
+        "category": "Predjelo"
+      }
+    ],
+    "2": [
+      {
+        "id": 201,
+        "name": "Smash Burger Classic",
+        "desc": "Dvostruki smash patty, cheddar, special sos",
+        "price": 690,
+        "icon": "🍔",
+        "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 720,
+        "category": "Burger"
+      },
+      {
+        "id": 202,
+        "name": "Bacon King Burger",
+        "desc": "Slanina, cheddar, BBQ sos, hrskavi luk",
+        "price": 850,
+        "icon": "🍔",
+        "img": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 890,
+        "category": "Burger"
+      },
+      {
+        "id": 203,
+        "name": "Chicken Wings x10",
+        "desc": "Hrskava piletina, BBQ ili ljuti sos",
+        "price": 790,
+        "icon": "🍗",
+        "img": "https://images.unsplash.com/photo-1527477396000-e27163b4bbed?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 850,
+        "category": "Piletina"
+      },
+      {
+        "id": 204,
+        "name": "Pomfrit XL",
+        "desc": "Sa čedar sosom i slaninom",
+        "price": 390,
+        "icon": "🍟",
+        "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 520,
+        "category": "Prilog"
+      },
+      {
+        "id": 205,
+        "name": "Milkshake",
+        "desc": "Čokolada, vanila ili jagoda",
+        "price": 350,
+        "icon": "🥤",
+        "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 340,
+        "category": "Piće"
+      }
+    ],
+    "3": [
+      {
+        "id": 301,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom, lukom i lepinjom",
+        "price": 790,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Roštilj"
+      },
+      {
+        "id": 302,
+        "name": "Pljeskavica gurmanska",
+        "desc": "Punjena sirom i kajmakom, 250g",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 780,
+        "category": "Roštilj"
+      },
+      {
+        "id": 303,
+        "name": "Ražnjići piletina",
+        "desc": "6 komada, prilog po izboru",
+        "price": 690,
+        "icon": "🍢",
+        "img": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 520,
+        "category": "Roštilj"
+      },
+      {
+        "id": 304,
+        "name": "Vešalica",
+        "desc": "Svinjetina, sir, šunka, 200g",
+        "price": 720,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1544025162-d76694265947?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Roštilj"
+      },
+      {
+        "id": 305,
+        "name": "Srpska salata",
+        "desc": "Paradajz, paprika, luk, ulje",
+        "price": 290,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 120,
+        "category": "Salata"
+      }
+    ],
+    "4": [
+      {
+        "id": 401,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 402,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 403,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 404,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 405,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "5": [
+      {
+        "id": 501,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 502,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 503,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 504,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 505,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "6": [
+      {
+        "id": 601,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 602,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 603,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 604,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 605,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "7": [
+      {
+        "id": 701,
+        "name": "Quinoa Bowl",
+        "desc": "Quinoa, avokado, cherry paradajz, krastavac",
+        "price": 650,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 420,
+        "category": "Bowl"
+      },
+      {
+        "id": 702,
+        "name": "Protein Smoothie",
+        "desc": "Banana, protein, bademovo mleko, bobice",
+        "price": 450,
+        "icon": "🥤",
+        "img": "https://images.unsplash.com/photo-1553530979-7ee52a2670c4?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 280,
+        "category": "Smoothie"
+      },
+      {
+        "id": 703,
+        "name": "Grilled Chicken Salad",
+        "desc": "Piletina, mix zelenih, cherry, masline",
+        "price": 720,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 380,
+        "category": "Salata"
+      }
+    ],
+    "10": [
+      {
+        "id": 1001,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 1002,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 1003,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 1004,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 1005,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "11": [
+      {
+        "id": 1101,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 1102,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 1103,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 1104,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 1105,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "12": [
+      {
+        "id": 1201,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 1202,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 1203,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 1204,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 1205,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "13": [
+      {
+        "id": 1301,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 1302,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 1303,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 1304,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 1305,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "14": [
+      {
+        "id": 1401,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 1402,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 1403,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 1404,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 1405,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "20": [
+      {
+        "id": 2001,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 2002,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 2003,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 2004,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 2005,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "21": [
+      {
+        "id": 2101,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 2102,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 2103,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 2104,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 2105,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "22": [
+      {
+        "id": 2201,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 2202,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 2203,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 2204,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 2205,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "23": [
+      {
+        "id": 2301,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 2302,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 2303,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 2304,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 2305,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "30": [
+      {
+        "id": 3001,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 3002,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 3003,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 3004,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 3005,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "31": [
+      {
+        "id": 3101,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 3102,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 3103,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 3104,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 3105,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "32": [
+      {
+        "id": 3201,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 3202,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 3203,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 3204,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 3205,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "40": [
+      {
+        "id": 4001,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 4002,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 4003,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 4004,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 4005,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "41": [
+      {
+        "id": 4101,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 4102,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 4103,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 4104,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 4105,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "42": [
+      {
+        "id": 4201,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 4202,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 4203,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 4204,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 4205,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "50": [
+      {
+        "id": 5001,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 5002,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 5003,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 5004,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 5005,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "51": [
+      {
+        "id": 5101,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 5102,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 5103,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 5104,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 5105,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "52": [
+      {
+        "id": 5201,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 5202,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 5203,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 5204,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 5205,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "60": [
+      {
+        "id": 6001,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6002,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6003,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6004,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6005,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "61": [
+      {
+        "id": 6101,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6102,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6103,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6104,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6105,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "62": [
+      {
+        "id": 6201,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6202,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6203,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6204,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6205,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "63": [
+      {
+        "id": 6301,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6302,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6303,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6304,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6305,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "64": [
+      {
+        "id": 6401,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6402,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6403,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6404,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6405,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "65": [
+      {
+        "id": 6501,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6502,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6503,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6504,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6505,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "66": [
+      {
+        "id": 6601,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6602,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6603,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6604,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6605,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ],
+    "67": [
+      {
+        "id": 6701,
+        "name": "Pljeskavica",
+        "desc": "200g, sa prilogom po izboru",
+        "price": 650,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 680,
+        "category": "Glavno"
+      },
+      {
+        "id": 6702,
+        "name": "Ćevapi 10kom",
+        "desc": "Sa kajmakom i lepinjom",
+        "price": 750,
+        "icon": "🥩",
+        "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop",
+        "hit": true,
+        "cal": 690,
+        "category": "Glavno"
+      },
+      {
+        "id": 6703,
+        "name": "Pizza Margherita",
+        "desc": "Paradajz, mocarela, bosiljak",
+        "price": 790,
+        "icon": "🍕",
+        "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 680,
+        "category": "Pizza"
+      },
+      {
+        "id": 6704,
+        "name": "Grčka salata",
+        "desc": "Paradajz, krastavac, feta, masline",
+        "price": 490,
+        "icon": "🥗",
+        "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 250,
+        "category": "Salata"
+      },
+      {
+        "id": 6705,
+        "name": "Palačinke",
+        "desc": "Nutela, banana, plazma",
+        "price": 390,
+        "icon": "🥞",
+        "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=200&h=200&fit=crop",
+        "hit": false,
+        "cal": 420,
+        "category": "Desert"
+      }
+    ]
+  }
+}

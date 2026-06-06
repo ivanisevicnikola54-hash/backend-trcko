@@ -1,0 +1,13 @@
+# Prosledi Authorization zaglavlje PHP-u (za Bearer token)
+RewriteEngine On
+RewriteCond %{HTTP:Authorization} ^(.+)$
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%1]
+
+# Sigurnost: zabrani direktan pristup osetljivim fajlovima preko HTTP-a
+# (service_account.json, logovi, SQL, seed podaci, token keš)
+<FilesMatch "\.(json|log|sql|md)$">
+  Require all denied
+</FilesMatch>
+
+# Dozvoli samo APK (ako je .apk; nije pogođen gornjim pravilom)
+
